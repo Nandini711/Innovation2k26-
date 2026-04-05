@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Event Registration - Innovation 2k26</title>
+  <style>
+    body { font-family: Arial; background: #f8f9fa; }
+    .container {
+      width: 400px; margin: 80px auto; background: white; padding: 30px;
+      border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 { text-align: center; color: #2a5298; }
+    input, select {
+      width: 100%; padding: 10px; margin: 10px 0;
+      border: 1px solid #ccc; border-radius: 5px;
+    }
+    button {
+      background: #2a5298; color: white; border: none;
+      padding: 10px; width: 100%; border-radius: 5px; cursor: pointer;
+    }
+    button:hover { background: #1e3c72; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Register for Innovation 2k26</h2>
+    <form action="register.php" method="POST">
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="text" name="department" placeholder="Department" required>
+      <select name="event" required>
+        <option value="">Select Event</option>
+        <option>Hackathon</option>
+        <option>Robo Race</option>
+        <option>Paper Presentation</option>
+        <option>Quiz Competition</option>
+      </select>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</body>
+</html>
